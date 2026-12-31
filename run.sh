@@ -21,7 +21,7 @@ stop_stage=12
 asr_config=config/train_asr_cse-sot.yaml
 train_set=train_960_1mix2mix
 valid_set="dev_clean_2mix"
-test_sets="test_clean_1mix test_clean_2mix"
+test_sets="test_clean_1mix test_clean_2mix test_clean_3mix"
 inference_config=config/decode/decode_asr_aed_and_ctc.yaml
 inference_asr_model=valid.acc.ave_10best.pth
 
